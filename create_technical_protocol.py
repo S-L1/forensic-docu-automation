@@ -69,7 +69,7 @@ for file in input_files:
     # add the image
     p = P()
     doc.text.addElement(p)
-    photoframe = Frame(width="400pt", height="250pt")
+    photoframe = Frame(width="500pt", height="250pt")
     href = doc.addPicture(file)
     photoframe.addElement(Image(href=href))
     p.addElement(photoframe)
